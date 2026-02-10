@@ -1,16 +1,32 @@
-## Hi there 👋
+# Tiago H. Trojahn
 
-<!--
-**Trojahn/Trojahn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Science Professor | Software Developer
 
-Here are some ideas to get you started:
+I am a Computer Science professor at IFSP (Federal Institute of São Paulo), São Carlos, Brazil, where I teach frontend and backend web development, database systems, containerized environments, and software engineering.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I hold both an MSc and a PhD from ICMC-USP (Institute of Mathematical and Computer Sciences, University of São Paulo). My research focuses on multimodal video segmentation and deep learning.
+
+---
+
+## Areas of Expertise
+
+- Full-Stack Web Development (Frontend & Backend)
+- Database Systems
+- Containerized Environments (Docker, Docker Compose)
+- Computer Vision with OpenCV
+- Deep Learning with PyTorch
+
+---
+
+## Research interests
+
+- Multimodal learning
+- Computer Vision
+- Deep Learning
+
+---
+
+## Contact
+
+- LinkedIn: https://www.linkedin.com/in/tiago-henrique-trojahn/
+- Email: tiagotrojahn@ifsp.edu.br
